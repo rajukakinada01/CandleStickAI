@@ -1,0 +1,17 @@
+BUILD APK USING ONLY YOUR ANDROID PHONE (cloud build)
+
+1. Download/extract this ZIP on your phone using Files or ZArchiver.
+2. In Chrome, open https://github.com and sign in/create a free account.
+3. Create a NEW repository named CandleStickAI. Choose Public (simplest for free GitHub Actions) or Private if your account allows Actions for private repos.
+4. Open the new repository > Add file > Upload files.
+5. Upload the CONTENTS of the CandleStickAI folder (including app, .github, build.gradle, settings.gradle, gradle.properties). If the phone file picker hides .github, use the GitHub website's Add file > Create new file and create `.github/workflows/build-apk.yml`, then paste the contents of the same file from this ZIP.
+6. Commit the files to the main branch.
+7. Open the repository's Actions tab. Select “Build CandleStick AI APK” > Run workflow > Run workflow.
+8. Wait for the workflow to finish with a green check. Open the completed run, scroll to Artifacts, and download `CandleStickAI-debug-apk`.
+9. Extract the downloaded artifact ZIP. It contains `app-debug.apk`.
+10. Tap app-debug.apk to install. If Android asks, allow your browser or file manager to install unknown apps, then install.
+
+Notes:
+- This creates a debug APK for personal testing, not a Play Store release APK.
+- The current app is an offline educational prototype with 8 built-in pattern explanations. It has no live market data, AI connection, Zerodha integration, or order execution.
+- Keep your GitHub account secure; never upload broker passwords, API secrets, or personal trading credentials.
